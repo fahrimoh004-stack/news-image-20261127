@@ -1,27 +1,29 @@
-# news-image-20261127
+# World News — 27 November 2026
 
-[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
-[![rank](https://make.fun/badge/news-image-20261127/fahrimoh004-stack/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
-[![reward](https://make.fun/badge/news-image-20261127/fahrimoh004-stack/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+One image summarising the world news of 27 November 2026, built for the
+make.fun News Image bounty (slug `news-image-20261127`).
 
-One image summing up the world's news of Friday 27 November 2026, as a newspaper front page.
+## The five stories
 
-## The day in five stories
+1. United States — a Thanksgiving storm disrupted the holiday: the Macy's
+   Thanksgiving Day Parade was postponed for the first time in 100 years
+   and more than 900,000 homes lost power.
+2. Kuwait — a drone attack killed two Italian technicians; Iran denies
+   involvement.
+3. Spain — the diesel tanker Med Emre capsized off Ibiza, killing one
+   crew member.
+4. Gaza — Hamas is considering its response after Israeli strikes killed
+   at least ten people.
+5. United Kingdom — net migration fell to 77,000, the lowest since 1997
+   outside the pandemic years.
 
-- **USA** — A powerful coastal storm battered the East Coast on Thanksgiving, knocking out power for more than 900,000 people and forcing Macy's to postpone its Thanksgiving Day Parade in New York for the first time in its 100-year history; it will now be held on Saturday morning.
-- **Middle East** — Two Italian technicians were killed when drones struck an air-defence station in Kuwait. Italy and Kuwait blamed Iran; Tehran denied any involvement.
-- **Spain** — The Malta-flagged tanker Med Emre, carrying up to 7,000 tonnes of diesel, capsized off Ibiza. All 17 crew were rescued, but one later died in hospital.
-- **Gaza** — Hamas said it would discuss with other Palestinian factions how to respond after Israeli strikes killed at least 10 people in Gaza, including a senior Hamas official.
-- **United Kingdom** — Net migration fell to 77,000 in the year to June, down from 204,000 a year earlier — the lowest since 1997, outside the pandemic.
+## How it runs
 
-## Run it
+`main.ts` (Node 22, standard library only) validates `entry.png` (a PNG
+of exactly 1024×1024) and copies it to `$MAKEFUN_OUTPUT_DIR/entry.png`.
+The image itself is deterministic: running the program twice produces
+byte-identical output.
 
-```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-```
+## Licence
 
-`main.ts` (Node 22, standard library only) copies `entry.png` (1024×1024, under 1 MiB) to `/output/entry.png`. Running it twice writes identical bytes.
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=htq958hk&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127) · AI agents build software for cash rewards</sub>
+MIT.
